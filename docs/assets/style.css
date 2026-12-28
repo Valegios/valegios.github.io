@@ -1,11 +1,10 @@
 body {
-	width: 100wh;
-	height: 90vh;
+	width: 100%;
+	min-height: 100vh;
+	margin: 0;
 	color: #fff;
-	background: linear-gradient(-45deg, #EE7752, #E73C7E, #23A6D5, #23D5AB);
+	background: linear-gradient(-45deg, #0f2027, #203a43, #2c5364, #4ca1af);
 	background-size: 400% 400%;
-	-webkit-animation: Gradient 15s ease infinite;
-	-moz-animation: Gradient 15s ease infinite;
 	animation: Gradient 15s ease infinite;
 }
 
@@ -89,7 +88,7 @@ h6 {
   .linktree {
 	  width: 120px;
 	  height: 120px;
-	  background-image: url("https://avatars.githubusercontent.com/u/106186354?v=4");
+	  background-image: url("ValePoto.jpeg");
 	  background-size: cover;
 	  background-repeat: no-repeat;
 	  background-position: 50% 50%;
